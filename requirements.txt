@@ -1,0 +1,26 @@
+# Python dependencies for Indian Stock Market Sentiment Analyzer
+# Install with: pip install -r requirements.txt
+
+# Multi-agent orchestration & LLM framework
+langgraph>=0.2.60
+langchain>=0.3.14
+langchain-core>=0.3.29
+
+# LLM provider integrations (default: Gemini; optional/fallback: OpenAI, Anthropic)
+langchain-google-genai>=2.0.8
+langchain-openai>=0.3.0
+langchain-anthropic>=0.3.5
+
+# Configuration, validation & data handling
+python-dotenv>=1.0.1
+pydantic>=2.9.0
+pandas>=2.2.3
+
+# News ingestion, HTML cleanup & market/corporate data
+feedparser>=6.0.11
+yfinance>=0.2.50
+requests>=2.32.3
+beautifulsoup4>=4.12.3
+
+# Rich terminal formatting
+rich>=13.9.4

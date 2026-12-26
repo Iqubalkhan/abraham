@@ -1,0 +1,151 @@
+run_id,timestamp_ist,domain,sentiment,impact_score,rank,symbol,company_name,last_price,change_1d_pct,change_5d_pct,market_cap_cr,relevance_note
+2eddb4d7,2026-12-27T03:32:02+05:30,Banking & Finance,mixed,8,1,HDFCBANK.NS,HDFC Bank Ltd,859.8,-0.6,-2.02,,Mixed sector exposure (Banking & Finance)
+2eddb4d7,2026-12-27T03:32:02+05:30,Banking & Finance,mixed,8,2,ICICIBANK.NS,ICICI Bank Ltd,1630.0,-0.13,-1.78,,Mixed sector exposure (Banking & Finance)
+2eddb4d7,2026-12-27T03:32:02+05:30,Banking & Finance,mixed,8,3,SBIN.NS,State Bank of India,1092.0,0.02,0.85,,Mixed sector exposure (Banking & Finance)
+2eddb4d7,2026-12-27T03:32:02+05:30,Banking & Finance,mixed,8,4,KOTAKBANK.NS,Kotak Mahindra Bank Ltd,510.0,-0.12,-1.72,,Mixed sector exposure (Banking & Finance)
+2eddb4d7,2026-12-27T03:32:02+05:30,Banking & Finance,mixed,8,5,AXISBANK.NS,Axis Bank Ltd,1393.3,-0.56,-2.55,,Mixed sector exposure (Banking & Finance)
+2eddb4d7,2026-12-27T03:32:02+05:30,Banking & Finance,mixed,8,6,BAJFINANCE.NS,Bajaj Finance Ltd,1075.0,-1.1,0.22,,Mixed sector exposure (Banking & Finance)
+2eddb4d7,2026-12-27T03:32:02+05:30,Banking & Finance,mixed,8,7,BAJAJFINSV.NS,Bajaj Finserv Ltd,1823.7,-0.12,-1.69,,Mixed sector exposure (Banking & Finance)
+2eddb4d7,2026-12-27T03:32:02+05:30,Banking & Finance,mixed,8,8,INDUSINDBK.NS,IndusInd Bank Ltd,1015.2,2.2,2.99,,Mixed sector exposure (Banking & Finance)
+2eddb4d7,2026-12-27T03:32:02+05:30,Banking & Finance,mixed,8,9,BANKBARODA.NS,Bank of Baroda,294.5,-0.07,1.15,,Mixed sector exposure (Banking & Finance)
+2eddb4d7,2026-12-27T03:32:02+05:30,Banking & Finance,mixed,8,10,JIOFIN.NS,Jio Financial Services Ltd,203.1,-0.68,-3.84,,Mixed sector exposure (Banking & Finance)
+2eddb4d7,2026-12-27T03:32:02+05:30,Oil & Gas,mixed,8,1,RELIANCE.NS,Reliance Industries Ltd,1228.8,-0.5,-1.22,,Mixed sector exposure (Oil & Gas)
+2eddb4d7,2026-12-27T03:32:02+05:30,Oil & Gas,mixed,8,2,ONGC.NS,Oil and Natural Gas Corporation Ltd,216.54,-0.62,0.48,,Mixed sector exposure (Oil & Gas)
+2eddb4d7,2026-12-27T03:32:02+05:30,Oil & Gas,mixed,8,3,BPCL.NS,Bharat Petroleum Corporation Ltd,291.8,-0.6,-1.19,,Mixed sector exposure (Oil & Gas)
+2eddb4d7,2026-12-27T03:32:02+05:30,Oil & Gas,mixed,8,4,IOC.NS,Indian Oil Corporation Ltd,146.69,0.38,3.0,,Mixed sector exposure (Oil & Gas)
+2eddb4d7,2026-12-27T03:32:02+05:30,Oil & Gas,mixed,8,5,HINDPETRO.NS,Hindustan Petroleum Corporation Ltd,393.2,0.5,0.63,,Mixed sector exposure (Oil & Gas)
+2eddb4d7,2026-12-27T03:32:02+05:30,Oil & Gas,mixed,8,6,GAIL.NS,GAIL (India) Ltd,180.61,-1.14,-0.76,,Mixed sector exposure (Oil & Gas)
+2eddb4d7,2026-12-27T03:32:02+05:30,Oil & Gas,mixed,8,7,OIL.NS,Oil India Ltd,416.3,-0.53,-1.72,,Mixed sector exposure (Oil & Gas)
+2eddb4d7,2026-12-27T03:32:02+05:30,Oil & Gas,mixed,8,8,PETRONET.NS,Petronet LNG Ltd,339.9,0.16,1.31,,Mixed sector exposure (Oil & Gas)
+2eddb4d7,2026-12-27T03:32:02+05:30,Oil & Gas,mixed,8,9,IGL.NS,Indraprastha Gas Ltd,145.91,-0.57,-0.37,,Mixed sector exposure (Oil & Gas)
+2eddb4d7,2026-12-27T03:32:02+05:30,Oil & Gas,mixed,8,10,MGL.NS,Mahanagar Gas Ltd,1117.6,0.81,0.02,,Mixed sector exposure (Oil & Gas)
+2eddb4d7,2026-12-27T03:32:02+05:30,IT,mixed,8,1,TCS.NS,Tata Consultancy Services Ltd,2474.9,-1.0,-0.81,,Mixed sector exposure (IT)
+2eddb4d7,2026-12-27T03:32:02+05:30,IT,mixed,8,2,INFY.NS,Infosys Ltd,1083.5,-2.03,-1.07,,Mixed sector exposure (IT)
+2eddb4d7,2026-12-27T03:32:02+05:30,IT,mixed,8,3,HCLTECH.NS,HCL Technologies Ltd,1394.0,-2.18,-2.76,,Mixed sector exposure (IT)
+2eddb4d7,2026-12-27T03:32:02+05:30,IT,mixed,8,4,WIPRO.NS,Wipro Ltd,182.13,-2.64,-2.97,,Mixed sector exposure (IT)
+2eddb4d7,2026-12-27T03:32:02+05:30,IT,mixed,8,5,TECHM.NS,Tech Mahindra Ltd,890.7,-3.61,-4.38,,Mixed sector exposure (IT)
+2eddb4d7,2026-12-27T03:32:02+05:30,IT,mixed,8,6,LTIM.NS,LTIMindtree Ltd,,,,,Mixed sector exposure (IT)
+2eddb4d7,2026-12-27T03:32:02+05:30,IT,mixed,8,7,PERSISTENT.NS,Persistent Systems Ltd,6035.0,-3.13,-2.58,,Mixed sector exposure (IT)
+2eddb4d7,2026-12-27T03:32:02+05:30,IT,mixed,8,8,COFORGE.NS,Coforge Ltd,2180.0,-4.72,-3.45,,Mixed sector exposure (IT)
+2eddb4d7,2026-12-27T03:32:02+05:30,IT,mixed,8,9,MPHASIS.NS,Mphasis Ltd,2267.0,-3.84,-6.13,,Mixed sector exposure (IT)
+2eddb4d7,2026-12-27T03:32:02+05:30,IT,mixed,8,10,OFSS.NS,Oracle Financial Services Software Ltd,9350.0,-3.67,0.86,,Mixed sector exposure (IT)
+2eddb4d7,2026-12-27T03:32:02+05:30,Metals,mixed,7,1,TATASTEEL.NS,Tata Steel Ltd,158.41,-0.57,-2.28,,Mixed sector exposure (Metals)
+2eddb4d7,2026-12-27T03:32:02+05:30,Metals,mixed,7,2,JSWSTEEL.NS,JSW Steel Ltd,1309.4,0.17,-0.23,,Mixed sector exposure (Metals)
+2eddb4d7,2026-12-27T03:32:02+05:30,Metals,mixed,7,3,HINDALCO.NS,Hindalco Industries Ltd,919.55,0.2,0.59,,Mixed sector exposure (Metals)
+2eddb4d7,2026-12-27T03:32:02+05:30,Metals,mixed,7,4,VEDL.NS,Vedanta Ltd,222.0,-0.36,-1.93,,Mixed sector exposure (Metals)
+2eddb4d7,2026-12-27T03:32:02+05:30,Metals,mixed,7,5,COALINDIA.NS,Coal India Ltd,383.0,0.16,-1.11,,Mixed sector exposure (Metals)
+2eddb4d7,2026-12-27T03:32:02+05:30,Metals,mixed,7,6,NMDC.NS,NMDC Ltd,65.1,-0.52,-1.08,,Mixed sector exposure (Metals)
+2eddb4d7,2026-12-27T03:32:02+05:30,Metals,mixed,7,7,SAIL.NS,Steel Authority of India Ltd,153.25,-0.16,-0.45,,Mixed sector exposure (Metals)
+2eddb4d7,2026-12-27T03:32:02+05:30,Metals,mixed,7,8,JINDALSTEL.NS,Jindal Steel & Power Ltd,1086.7,-0.67,-1.57,,Mixed sector exposure (Metals)
+2eddb4d7,2026-12-27T03:32:02+05:30,Metals,mixed,7,9,NATIONALUM.NS,National Aluminium Company Ltd,291.7,-0.27,-1.14,,Mixed sector exposure (Metals)
+2eddb4d7,2026-12-27T03:32:02+05:30,Metals,mixed,7,10,HINDZINC.NS,Hindustan Zinc Ltd,534.4,0.27,-0.63,,Mixed sector exposure (Metals)
+2eddb4d7,2026-12-27T03:32:02+05:30,Auto,mixed,6,1,MARUTI.NS,Maruti Suzuki India Ltd,13231.0,-1.63,-2.04,,Mixed sector exposure (Auto)
+2eddb4d7,2026-12-27T03:32:02+05:30,Auto,mixed,6,2,M&M.NS,Mahindra & Mahindra Ltd,3442.0,-1.79,-1.44,,Mixed sector exposure (Auto)
+2eddb4d7,2026-12-27T03:32:02+05:30,Auto,mixed,6,3,TATAMOTORS.NS,Tata Motors Ltd,,,,,Mixed sector exposure (Auto)
+2eddb4d7,2026-12-27T03:32:02+05:30,Auto,mixed,6,4,BAJAJ-AUTO.NS,Bajaj Auto Ltd,10385.0,0.34,0.72,,Mixed sector exposure (Auto)
+2eddb4d7,2026-12-27T03:32:02+05:30,Auto,mixed,6,5,EICHERMOT.NS,Eicher Motors Ltd,8335.0,-0.82,-0.25,,Mixed sector exposure (Auto)
+2eddb4d7,2026-12-27T03:32:02+05:30,Auto,mixed,6,6,HEROMOTOCO.NS,Hero MotoCorp Ltd,5230.0,-0.38,-0.44,,Mixed sector exposure (Auto)
+2eddb4d7,2026-12-27T03:32:02+05:30,Auto,mixed,6,7,TVSMOTOR.NS,TVS Motor Company Ltd,4240.0,-0.99,-2.42,,Mixed sector exposure (Auto)
+2eddb4d7,2026-12-27T03:32:02+05:30,Auto,mixed,6,8,ASHOKLEY.NS,Ashok Leyland Ltd,140.51,-1.05,-4.86,,Mixed sector exposure (Auto)
+2eddb4d7,2026-12-27T03:32:02+05:30,Auto,mixed,6,9,BHARATFORG.NS,Bharat Forge Ltd,1840.9,-2.78,-4.75,,Mixed sector exposure (Auto)
+2eddb4d7,2026-12-27T03:32:02+05:30,Auto,mixed,6,10,MOTHERSON.NS,Samvardhana Motherson International Ltd,164.0,-0.97,-2.96,,Mixed sector exposure (Auto)
+28b8a4de,2026-12-27T03:35:31+05:30,Banking & Finance,mixed,8,1,HDFCBANK.NS,HDFC Bank Ltd,859.8,-0.6,-2.02,,Top Banking & Finance constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Banking & Finance,mixed,8,2,ICICIBANK.NS,ICICI Bank Ltd,1630.0,-0.13,-1.78,,Top Banking & Finance constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Banking & Finance,mixed,8,3,SBIN.NS,State Bank of India,1092.0,0.02,0.85,,Top Banking & Finance constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Banking & Finance,mixed,8,4,KOTAKBANK.NS,Kotak Mahindra Bank Ltd,510.0,-0.12,-1.72,,Top Banking & Finance constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Banking & Finance,mixed,8,5,AXISBANK.NS,Axis Bank Ltd,1393.3,-0.56,-2.55,,Top Banking & Finance constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Banking & Finance,mixed,8,6,BAJFINANCE.NS,Bajaj Finance Ltd,1075.0,-1.1,0.22,,Top Banking & Finance constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Banking & Finance,mixed,8,7,BAJAJFINSV.NS,Bajaj Finserv Ltd,1823.7,-0.12,-1.69,,Top Banking & Finance constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Banking & Finance,mixed,8,8,INDUSINDBK.NS,IndusInd Bank Ltd,1015.2,2.2,2.99,,Top Banking & Finance constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Banking & Finance,mixed,8,9,BANKBARODA.NS,Bank of Baroda,294.5,-0.07,1.15,,Top Banking & Finance constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Banking & Finance,mixed,8,10,JIOFIN.NS,Jio Financial Services Ltd,203.1,-0.68,-3.84,,Top Banking & Finance constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Oil & Gas,mixed,8,1,RELIANCE.NS,Reliance Industries Ltd,1228.8,-0.5,-1.22,,Top Oil & Gas constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Oil & Gas,mixed,8,2,ONGC.NS,Oil and Natural Gas Corporation Ltd,216.54,-0.62,0.48,,Top Oil & Gas constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Oil & Gas,mixed,8,3,BPCL.NS,Bharat Petroleum Corporation Ltd,291.8,-0.6,-1.19,,Top Oil & Gas constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Oil & Gas,mixed,8,4,IOC.NS,Indian Oil Corporation Ltd,146.69,0.38,3.0,,Top Oil & Gas constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Oil & Gas,mixed,8,5,HINDPETRO.NS,Hindustan Petroleum Corporation Ltd,393.2,0.5,0.63,,Top Oil & Gas constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Oil & Gas,mixed,8,6,GAIL.NS,GAIL (India) Ltd,180.61,-1.14,-0.76,,Top Oil & Gas constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Oil & Gas,mixed,8,7,OIL.NS,Oil India Ltd,416.3,-0.53,-1.72,,Top Oil & Gas constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Oil & Gas,mixed,8,8,PETRONET.NS,Petronet LNG Ltd,339.9,0.16,1.31,,Top Oil & Gas constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Oil & Gas,mixed,8,9,IGL.NS,Indraprastha Gas Ltd,145.91,-0.57,-0.37,,Top Oil & Gas constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Oil & Gas,mixed,8,10,MGL.NS,Mahanagar Gas Ltd,1117.6,0.81,0.02,,Top Oil & Gas constituent
+28b8a4de,2026-12-27T03:35:31+05:30,IT,mixed,8,1,TCS.NS,Tata Consultancy Services Ltd,2474.9,-1.0,-0.81,,Top IT constituent
+28b8a4de,2026-12-27T03:35:31+05:30,IT,mixed,8,2,INFY.NS,Infosys Ltd,1083.5,-2.03,-1.07,,Top IT constituent
+28b8a4de,2026-12-27T03:35:31+05:30,IT,mixed,8,3,HCLTECH.NS,HCL Technologies Ltd,1394.0,-2.18,-2.76,,Top IT constituent
+28b8a4de,2026-12-27T03:35:31+05:30,IT,mixed,8,4,WIPRO.NS,Wipro Ltd,182.13,-2.64,-2.97,,Top IT constituent
+28b8a4de,2026-12-27T03:35:31+05:30,IT,mixed,8,5,TECHM.NS,Tech Mahindra Ltd,890.7,-3.61,-4.38,,Top IT constituent
+28b8a4de,2026-12-27T03:35:31+05:30,IT,mixed,8,6,LTIM.NS,LTIMindtree Ltd,,,,,Top IT constituent
+28b8a4de,2026-12-27T03:35:31+05:30,IT,mixed,8,7,PERSISTENT.NS,Persistent Systems Ltd,6035.0,-3.13,-2.58,,Top IT constituent
+28b8a4de,2026-12-27T03:35:31+05:30,IT,mixed,8,8,COFORGE.NS,Coforge Ltd,2180.0,-4.72,-3.45,,Top IT constituent
+28b8a4de,2026-12-27T03:35:31+05:30,IT,mixed,8,9,MPHASIS.NS,Mphasis Ltd,2267.0,-3.84,-6.13,,Top IT constituent
+28b8a4de,2026-12-27T03:35:31+05:30,IT,mixed,8,10,OFSS.NS,Oracle Financial Services Software Ltd,9350.0,-3.67,0.86,,Top IT constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Metals,mixed,7,1,TATASTEEL.NS,Tata Steel Ltd,158.41,-0.57,-2.28,,Top Metals constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Metals,mixed,7,2,JSWSTEEL.NS,JSW Steel Ltd,1309.4,0.17,-0.23,,Top Metals constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Metals,mixed,7,3,HINDALCO.NS,Hindalco Industries Ltd,919.55,0.2,0.59,,Top Metals constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Metals,mixed,7,4,VEDL.NS,Vedanta Ltd,222.0,-0.36,-1.93,,Top Metals constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Metals,mixed,7,5,COALINDIA.NS,Coal India Ltd,383.0,0.16,-1.11,,Top Metals constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Metals,mixed,7,6,NMDC.NS,NMDC Ltd,65.1,-0.52,-1.08,,Top Metals constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Metals,mixed,7,7,SAIL.NS,Steel Authority of India Ltd,153.25,-0.16,-0.45,,Top Metals constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Metals,mixed,7,8,JINDALSTEL.NS,Jindal Steel & Power Ltd,1086.7,-0.67,-1.57,,Top Metals constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Metals,mixed,7,9,NATIONALUM.NS,National Aluminium Company Ltd,291.7,-0.27,-1.14,,Top Metals constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Metals,mixed,7,10,HINDZINC.NS,Hindustan Zinc Ltd,534.4,0.27,-0.63,,Top Metals constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Auto,mixed,6,1,MARUTI.NS,Maruti Suzuki India Ltd,13231.0,-1.63,-2.04,,Top Auto constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Auto,mixed,6,2,M&M.NS,Mahindra & Mahindra Ltd,3442.0,-1.79,-1.44,,Top Auto constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Auto,mixed,6,3,TATAMOTORS.NS,Tata Motors Ltd,,,,,Top Auto constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Auto,mixed,6,4,BAJAJ-AUTO.NS,Bajaj Auto Ltd,10385.0,0.34,0.72,,Top Auto constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Auto,mixed,6,5,EICHERMOT.NS,Eicher Motors Ltd,8335.0,-0.82,-0.25,,Top Auto constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Auto,mixed,6,6,HEROMOTOCO.NS,Hero MotoCorp Ltd,5230.0,-0.38,-0.44,,Top Auto constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Auto,mixed,6,7,TVSMOTOR.NS,TVS Motor Company Ltd,4240.0,-0.99,-2.42,,Top Auto constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Auto,mixed,6,8,ASHOKLEY.NS,Ashok Leyland Ltd,140.51,-1.05,-4.86,,Top Auto constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Auto,mixed,6,9,BHARATFORG.NS,Bharat Forge Ltd,1840.9,-2.78,-4.75,,Top Auto constituent
+28b8a4de,2026-12-27T03:35:31+05:30,Auto,mixed,6,10,MOTHERSON.NS,Samvardhana Motherson International Ltd,164.0,-0.97,-2.96,,Top Auto constituent
+6ff73b60,2026-12-27T03:40:50+05:30,Defence,bullish,9,1,HAL.NS,Hindustan Aeronautics Ltd,5678.0,-0.86,4.64,,Key beneficiary of massive domestic aircraft manufacturing and defense indigenization push.
+6ff73b60,2026-12-27T03:40:50+05:30,Defence,bullish,9,2,BEL.NS,Bharat Electronics Ltd,412.4,-2.72,-2.51,,"Dominant player in defense electronics, benefiting from rising tech-driven military modernization."
+6ff73b60,2026-12-27T03:40:50+05:30,Defence,bullish,9,3,MAZDOCK.NS,Mazagon Dock Shipbuilders Ltd,1873.3,-1.2,0.45,,Leading shipbuilder reaping rewards from major naval modernization and submarine expansion programs.
+6ff73b60,2026-12-27T03:40:50+05:30,Defence,bullish,9,4,COCHINSHIP.NS,Cochin Shipyard Ltd,1065.0,-1.39,-2.74,,Strong order book driven by rising naval fleet expansion and commercial shipbuilding demand.
+6ff73b60,2026-12-27T03:40:50+05:30,Defence,bullish,9,5,BDL.NS,Bharat Dynamics Ltd,1119.8,-0.37,-1.51,,"Prime manufacturer of guided missiles, riding the wave of robust domestic defense procurement."
+6ff73b60,2026-12-27T03:40:50+05:30,Defence,bullish,9,6,GRSE.NS,Garden Reach Shipbuilders & Engineers Ltd,2156.0,-0.82,-1.62,,Well-positioned naval shipbuilder benefiting from continuous defense capital allocation and export orders.
+6ff73b60,2026-12-27T03:40:50+05:30,Defence,bullish,9,7,DATAPATTNS.NS,Data Patterns (India) Ltd,5225.6,0.15,3.11,,High-growth defense electronics and radar provider capitalizing on indigenous technology demand.
+6ff73b60,2026-12-27T03:40:50+05:30,Defence,bullish,9,8,SOLARINDS.NS,Solar Industries India Ltd,19440.0,-0.72,-2.31,,Leading explosives manufacturer gaining from high-margin defense ammunition exports and orders.
+6ff73b60,2026-12-27T03:40:50+05:30,Defence,bullish,9,9,BEML.NS,BEML Ltd,2383.5,-1.86,3.06,,Benefits from heavy equipment demand for defense mobility and strategic sector logistics.
+6ff73b60,2026-12-27T03:40:50+05:30,Defence,bullish,9,10,ASTRAMICRO.NS,Astra Microwave Products Ltd,1892.5,4.99,7.11,,Niche supplier of microwave components leveraging rising domestic radar and missile system demand.
+6ff73b60,2026-12-27T03:40:50+05:30,IT,mixed,8,1,TCS.NS,Tata Consultancy Services Ltd,2474.9,-1.0,-0.81,,Major IT exporter facing mixed global headwinds and strong dividend yield support.
+6ff73b60,2026-12-27T03:40:50+05:30,IT,mixed,8,2,INFY.NS,Infosys Ltd,1083.5,-2.03,-1.07,,Global tech giant balancing macro headwinds against stable cash generation.
+6ff73b60,2026-12-27T03:40:50+05:30,IT,mixed,8,3,HCLTECH.NS,HCL Technologies Ltd,1394.0,-2.18,-2.76,,IT major reacting to mixed US demand and tech sector valuation pressures.
+6ff73b60,2026-12-27T03:40:50+05:30,IT,mixed,8,4,WIPRO.NS,Wipro Ltd,182.13,-2.64,-2.97,,Faces global tech spending uncertainty alongside broader domestic index lag.
+6ff73b60,2026-12-27T03:40:50+05:30,IT,mixed,8,5,TECHM.NS,Tech Mahindra Ltd,890.7,-3.61,-4.38,,Telecom and tech segments pressured by global headwinds and sector rotation.
+6ff73b60,2026-12-27T03:40:50+05:30,IT,mixed,8,6,LTIM.NS,LTIMindtree Ltd,,,,,Mid-to-large cap IT player impacted by volatile discretionary tech spending trends.
+6ff73b60,2026-12-27T03:40:50+05:30,IT,mixed,8,7,PERSISTENT.NS,Persistent Systems Ltd,6035.0,-3.13,-2.58,,Mid-tier tech firm navigating mixed global cues and high valuation expectations.
+6ff73b60,2026-12-27T03:40:50+05:30,IT,mixed,8,8,COFORGE.NS,Coforge Ltd,2180.0,-4.72,-3.45,,Growth-focused IT player reacting to shifting overseas demand and sector sentiment.
+6ff73b60,2026-12-27T03:40:50+05:30,IT,mixed,8,9,MPHASIS.NS,Mphasis Ltd,2267.0,-3.84,-6.13,,Mortgage and tech verticals sensitive to US macroeconomic headwinds and volatility.
+6ff73b60,2026-12-27T03:40:50+05:30,IT,mixed,8,10,OFSS.NS,Oracle Financial Services Software Ltd,9350.0,-3.67,0.86,,Niche IT services firm balancing global banking software demand with headwinds.
+6ff73b60,2026-12-27T03:40:50+05:30,Banking & Finance,mixed,7,1,HDFCBANK.NS,HDFC Bank Ltd,859.8,-0.6,-2.02,,Heavyweight performance drag creates cautious sector outlook.
+6ff73b60,2026-12-27T03:40:50+05:30,Banking & Finance,mixed,7,2,ICICIBANK.NS,ICICI Bank Ltd,1630.0,-0.13,-1.78,,Large-cap banking peer reacts to broader financial sector sentiment.
+6ff73b60,2026-12-27T03:40:50+05:30,Banking & Finance,mixed,7,3,SBIN.NS,State Bank of India,1092.0,0.02,0.85,,Public sector banking bellwether affected by cautious market sentiment.
+6ff73b60,2026-12-27T03:40:50+05:30,Banking & Finance,mixed,7,4,KOTAKBANK.NS,Kotak Mahindra Bank Ltd,510.0,-0.12,-1.72,,Private bank impacted by overall subdued sectoral performance drags.
+6ff73b60,2026-12-27T03:40:50+05:30,Banking & Finance,mixed,7,5,AXISBANK.NS,Axis Bank Ltd,1393.3,-0.56,-2.55,,Private lender sentiment weighed down by heavyweight financial weakness.
+6ff73b60,2026-12-27T03:40:50+05:30,Banking & Finance,mixed,7,6,BAJFINANCE.NS,Bajaj Finance Ltd,1075.0,-1.1,0.22,,NBFC major mirrors broader financial sector cautiousness and drag.
+6ff73b60,2026-12-27T03:40:50+05:30,Banking & Finance,mixed,7,7,BAJAJFINSV.NS,Bajaj Finserv Ltd,1823.7,-0.12,-1.69,,Financial conglomerate impacted by cautious near-term sector outlook.
+6ff73b60,2026-12-27T03:40:50+05:30,Banking & Finance,mixed,7,8,INDUSINDBK.NS,IndusInd Bank Ltd,1015.2,2.2,2.99,,Mid-to-large private bank pressured by cautious banking sentiment.
+6ff73b60,2026-12-27T03:40:50+05:30,Banking & Finance,mixed,7,9,BANKBARODA.NS,Bank of Baroda,294.5,-0.07,1.15,,State-owned lender influenced by mixed sectoral performance trends.
+6ff73b60,2026-12-27T03:40:50+05:30,Banking & Finance,mixed,7,10,JIOFIN.NS,Jio Financial Services Ltd,203.1,-0.68,-3.84,,New-age financial entity reacts to cautious banking market mood.
+6ff73b60,2026-12-27T03:40:50+05:30,Oil & Gas,neutral,6,1,RELIANCE.NS,Reliance Industries Ltd,1228.8,-0.5,-1.22,,Integrated energy major impacted by global crude price stability and refining margins.
+6ff73b60,2026-12-27T03:40:50+05:30,Oil & Gas,neutral,6,2,ONGC.NS,Oil and Natural Gas Corporation Ltd,216.54,-0.62,0.48,,Upstream producer sensitive to global crude oil price realizations.
+6ff73b60,2026-12-27T03:40:50+05:30,Oil & Gas,neutral,6,3,BPCL.NS,Bharat Petroleum Corporation Ltd,291.8,-0.6,-1.19,,OмC whose marketing margins and refining economics depend on crude stability.
+6ff73b60,2026-12-27T03:40:50+05:30,Oil & Gas,neutral,6,4,IOC.NS,Indian Oil Corporation Ltd,146.69,0.38,3.0,,State refiner influenced by stable global crude prices and domestic fuel demand.
+6ff73b60,2026-12-27T03:40:50+05:30,Oil & Gas,neutral,6,5,HINDPETRO.NS,Hindustan Petroleum Corporation Ltd,393.2,0.5,0.63,,Refining and marketing margins align with steady global crude trends.
+6ff73b60,2026-12-27T03:40:50+05:30,Oil & Gas,neutral,6,6,GAIL.NS,GAIL (India) Ltd,180.61,-1.14,-0.76,,Gas utility affected by broader energy sector dynamics and LNG pricing.
+6ff73b60,2026-12-27T03:40:50+05:30,Oil & Gas,neutral,6,7,OIL.NS,Oil India Ltd,416.3,-0.53,-1.72,,Upstream crude and gas producer impacted by global energy price trends.
+6ff73b60,2026-12-27T03:40:50+05:30,Oil & Gas,neutral,6,8,PETRONET.NS,Petronet LNG Ltd,339.9,0.16,1.31,,LNG importer sensitive to global gas pricing and supply stability.
+6ff73b60,2026-12-27T03:40:50+05:30,Oil & Gas,neutral,6,9,IGL.NS,Indraprastha Gas Ltd,145.91,-0.57,-0.37,,City gas distributor influenced by overall gas sourcing costs and energy policies.
+6ff73b60,2026-12-27T03:40:50+05:30,Oil & Gas,neutral,6,10,MGL.NS,Mahanagar Gas Ltd,1117.6,0.81,0.02,,City gas distributor impacted by natural gas pricing and sectoral dynamics.
+6ff73b60,2026-12-27T03:40:50+05:30,FMCG,neutral,5,1,HINDUNILVR.NS,Hindustan Unilever Ltd,2125.0,-2.92,-1.94,,Mixed state taxes and regulations impact volume growth and rural consumer demand.
+6ff73b60,2026-12-27T03:40:50+05:30,FMCG,neutral,5,2,ITC.NS,ITC Ltd,296.5,-2.44,-2.6,,State-level tax policies on cigarettes and FMCG products pose mixed earnings risks.
+6ff73b60,2026-12-27T03:40:50+05:30,FMCG,neutral,5,3,NESTLEIND.NS,Nestle India Ltd,1281.5,-0.97,-1.57,,Changing regional compliance and raw material costs affect packaged food margins.
+6ff73b60,2026-12-27T03:40:50+05:30,FMCG,neutral,5,4,BRITANNIA.NS,Britannia Industries Ltd,4691.6,-1.13,-3.86,,Regional taxation shifts and consumer demand trends influence bakery margins.
+6ff73b60,2026-12-27T03:40:50+05:30,FMCG,neutral,5,5,TATACONSUM.NS,Tata Consumer Products Ltd,1140.0,-1.7,-0.78,,Beverage and food segments navigate varying state distribution and tax dynamics.
+6ff73b60,2026-12-27T03:40:50+05:30,FMCG,neutral,5,6,DABUR.NS,Dabur India Ltd,380.3,-1.48,-3.56,,Ayurvedic and personal care portfolios face mixed state-level regulatory cost impacts.
+6ff73b60,2026-12-27T03:40:50+05:30,FMCG,neutral,5,7,GODREJCP.NS,Godrej Consumer Products Ltd,847.0,-2.64,-5.46,,Household and personal care segments react to shifting regional tax structures.
+6ff73b60,2026-12-27T03:40:50+05:30,FMCG,neutral,5,8,MARICO.NS,Marico Ltd,950.0,-1.16,-0.77,,Rural consumption trends and regional tax variations impact edible oil margins.
+6ff73b60,2026-12-27T03:40:50+05:30,FMCG,neutral,5,9,COLPAL.NS,Colgate-Palmolive (India) Ltd,1598.2,-1.04,-5.88,,Oral care demand responds to regional pricing adjustments and taxation changes.
+6ff73b60,2026-12-27T03:40:50+05:30,FMCG,neutral,5,10,VBL.NS,Varun Beverages Ltd,418.2,-1.25,-3.42,,Beverage demand and state taxation on soft drinks directly influence volume growth.
