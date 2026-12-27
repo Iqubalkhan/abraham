@@ -24,6 +24,8 @@ load_dotenv(dotenv_path=PROJECT_ROOT / ".env", override=False)
 DEFAULT_WATCHLIST_CSV: Path = PROJECT_ROOT / "mystocklist.csv"
 DEFAULT_LATEST_STOCK_CSV: Path = PROJECT_ROOT / "latest_stock_list.csv"
 REPORTS_DIR: Path = PROJECT_ROOT / "reports"
+MYSTOCKS_SUBDIR: str = "mystocks"
+ABRAHAM_STOCKS_SUBDIR: str = "Abraham stocks"
 
 # Regions explicitly required by Task 1 (India prioritized for domestic impact).
 REQUIRED_REGIONS: List[str] = [
