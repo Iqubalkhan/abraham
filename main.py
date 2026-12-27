@@ -24,8 +24,14 @@ from rich.console import Console
 from rich.panel import Panel
 from rich.table import Table
 
-from src.config import DEFAULT_LATEST_STOCK_CSV, DEFAULT_WATCHLIST_CSV, load_settings
-from src.data_sources import now_ist_iso
+from src.config import (
+    ABRAHAM_STOCKS_SUBDIR,
+    DEFAULT_WATCHLIST_CSV,
+    MYSTOCKS_SUBDIR,
+    REPORTS_DIR,
+    load_settings,
+)
+from src.data_sources import build_timestamped_csv_path, now_ist_iso
 from src.graph import build_analyzer_graph
 from src.llm_client import ResilientLLMClient
 from src.token_tracker import TokenTracker
@@ -47,8 +53,11 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--output-csv",
         type=Path,
-        default=DEFAULT_LATEST_STOCK_CSV,
-        help="Path to latest_stock_list.csv append-only output file",
+        default=None,
+        help=(
+            "Optional custom path for latest_stock_list CSV. By default, saves to "
+            "reports/<YYYY-MM-DD>/Abraham stocks/latest_stock_list_<timestamp>.csv"
+        ),
     )
     parser.add_argument(
         "--max-news-per-region",
@@ -91,7 +100,13 @@ def _save_analysis_reports(result: Dict[str, Any], reports_dir: Path) -> Dict[st
 
     predictions = result.get("predictions", [])
     if predictions:
-        pred_csv = reports_dir / "predictions.csv"
+        pred_csv = build_timestamped_csv_path(
+            reports_dir,
+            MYSTOCKS_SUBDIR,
+            "predictions",
+            result.get("timestamp_ist", ""),
+        )
+        pred_csv.parent.mkdir(parents=True, exist_ok=True)
         pd.DataFrame(predictions).to_csv(pred_csv, index=False, encoding="utf-8")
         paths["predictions_csv"] = pred_csv
 
@@ -286,9 +301,19 @@ def main() -> None:
     args = parse_args()
     _configure_logging(args.verbose)
 
+    run_id = uuid.uuid4().hex[:8]
+    timestamp_ist = now_ist_iso()
+
+    output_csv = args.output_csv or build_timestamped_csv_path(
+        REPORTS_DIR,
+        ABRAHAM_STOCKS_SUBDIR,
+        "latest_stock_list",
+        timestamp_ist,
+    )
+
     settings = load_settings(
         watchlist_csv=args.watchlist,
-        latest_stock_csv=args.output_csv,
+        latest_stock_csv=output_csv,
     )
 
     # Auto-switch to informative error if user forgot to set an API key.
@@ -300,9 +325,6 @@ def main() -> None:
             f"to test news fetching, CSV appending, and corporate data with 0 tokens."
         )
         raise SystemExit(1)
-
-    run_id = uuid.uuid4().hex[:8]
-    timestamp_ist = now_ist_iso()
 
     tracker = TokenTracker(run_id=run_id)
     llm_client = ResilientLLMClient(settings=settings, tracker=tracker)
@@ -328,7 +350,9 @@ def main() -> None:
     _print_console_summary(result, settings.latest_stock_csv)
 
     console.print(
-        f"\n[dim]Saved briefing:[/dim] {saved.get('briefing_md')}  |  "
+        f"\n[dim]Saved predictions:[/dim] {saved.get('predictions_csv')}  |  "
+        f"[dim]Saved latest stocks:[/dim] {settings.latest_stock_csv}\n"
+        f"[dim]Saved briefing:[/dim] {saved.get('briefing_md')}  |  "
         f"[dim]Token report:[/dim] {settings.reports_dir / 'token_usage_report.md'}"
     )
 

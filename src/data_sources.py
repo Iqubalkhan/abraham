@@ -556,6 +556,27 @@ def append_latest_stock_list_csv(path: Path, rows: List[Dict[str, Any]]) -> int:
     return len(df)
 
 
+def build_timestamped_csv_path(
+    base_dir: Path,
+    subfolder: str,
+    filename_stem: str,
+    timestamp_ist: str = "",
+) -> Path:
+    """Build ``<base_dir>/<YYYY-MM-DD>/<subfolder>/<stem>_<YYYY-MM-DD_HH-MM-SS>.csv``."""
+    dt: datetime
+    if timestamp_ist:
+        try:
+            dt = datetime.fromisoformat(timestamp_ist)
+        except ValueError:
+            dt = datetime.now(IST)
+    else:
+        dt = datetime.now(IST)
+
+    date_folder = dt.strftime("%Y-%m-%d")
+    ts_slug = dt.strftime("%Y-%m-%d_%H-%M-%S")
+    return base_dir / date_folder / subfolder / f"{filename_stem}_{ts_slug}.csv"
+
+
 def now_ist_iso() -> str:
     """Return current Indian Standard Time formatted as ISO-8601 string."""
     return datetime.now(IST).isoformat(timespec="seconds")
